@@ -24,6 +24,16 @@ Total: **762** lines of code across **16** files in the top 5 languages.
 | Autoconf | 5 | 0 | 0 | 1 |
 | Markdown | 0 | 104 | 55 | 2 |
 
+## OpenSSF Scorecard
+
+Overall score: **4 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (2/10) — Found 4/16 approved changesets -- score normalized to 2
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## Source
 
 - **Upstream**: <https://github.com/click-contrib/click-man>
@@ -46,12 +56,12 @@ Total: **762** lines of code across **16** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 0 | 2 | 2 | 0 | 1 | 7 |
-| last180d | 2026-07-03 | 0 | 2 | 2 | 0 | 2 | 7 |
-| 360d | 2026-01-04 | 0 | 4 | 2 | 0 | 3 | 9 |
-| last720d | 2025-01-09 | 0 | 5 | 2 | 0 | 4 | 14 |
+| 30d | 2026-12-01 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 0 | 2 | 2 | 0 | 1 | 7 |
+| last180d | 2026-07-04 | 0 | 2 | 2 | 0 | 2 | 7 |
+| 360d | 2026-01-05 | 0 | 4 | 2 | 0 | 3 | 9 |
+| last720d | 2025-01-10 | 0 | 5 | 2 | 0 | 4 | 14 |
 
 ## Improve this data
 
@@ -62,4 +72,4 @@ Install metadata for click-man lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:34:05Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:34:30Z._
